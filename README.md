@@ -8,7 +8,7 @@ Inspect `server.xml`, `web.xml`, `context.xml`, `tomcat-users.xml`, `catalina.pr
 
 - Apache Tomcat server and context configurations (`server.xml`, `context.xml`).
 - Java and Jakarta EE deployment descriptors (`web.xml`).
-- Tomcat realm user accounts and Catalina properties (`tomcat-users.xml`, `catalina.properties`).
+- Tomcat user accounts and Catalina properties (`tomcat-users.xml`, `catalina.properties`).
 - Eclipse Jetty server configuration (`jetty.xml`).
 
 ## The free part
@@ -16,7 +16,7 @@ Inspect `server.xml`, `web.xml`, `context.xml`, `tomcat-users.xml`, `catalina.pr
 - Summary bar shows config format, connector/resource count, security option count and findings.
 - Config table lists every parsed connector, valve, JNDI resource, user account, servlet parameter and property with scope, value and risk status.
 - Connectors & Resources view highlights HTTP/AJP ports, TLS settings, shutdown ports and JNDI datasources.
-- Security & Policy view lists session cookies, CORS filters, error valves, realm roles and directory listing flags.
+- Security & Policy view lists session cookies, CORS filters, error valves, user roles and directory listing flags.
 - Findings view flags Ghostcat AJP connectors without `secretRequired="true"`, default shutdown port/command, weak TLS/SSL protocols, unencrypted HTTP connectors, plaintext `tomcat-users.xml` or JNDI passwords, `manager-gui`/`admin-gui` roles, `listings=true`, missing `http-only`/`secure` cookie flags, wildcard CORS and verbose error valves.
 
 ## The Pro tools, with 1 free try

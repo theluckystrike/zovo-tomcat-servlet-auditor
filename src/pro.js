@@ -14,7 +14,7 @@ const FEATURES = {
   },
   diffTomcatServlet: {
     title: 'Compare two servlet configs',
-    detail: 'Compares two Tomcat or Jetty servlet container configs in Markdown across connectors, realms, cookies and findings.',
+    detail: 'Compares two Tomcat or Jetty servlet container configs in Markdown across connectors, auth stores, cookies and findings.',
   },
   exportTomcatInventory: {
     title: 'Export servlet config report',

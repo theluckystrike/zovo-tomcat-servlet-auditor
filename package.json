@@ -233,7 +233,7 @@
           "default": 100,
           "minimum": 20,
           "maximum": 500,
-          "description": "Parsed connectors, realms, JNDI resources, servlet rules and findings shown on one page."
+          "description": "Parsed connectors, auth stores, JNDI resources, servlet rules and findings shown on one page."
         },
         "zovoTomcatServlet.showProTools": {
           "type": "boolean",
@@ -269,7 +269,7 @@
             "description": "Click any server.xml, web.xml, context.xml, tomcat-users.xml, catalina.properties or jetty.xml file in the Explorer, or run Open in Tomcat & Servlet Auditor.\n[Open the sample Tomcat server.xml](command:zovoTomcatServlet.openSample)",
             "media": {
               "image": "images/screenshot.png",
-              "altText": "A server.xml file open in the viewer showing connectors, realms, valves and security findings."
+              "altText": "A server.xml file open in the viewer showing connectors, auth stores, valves and security findings."
             },
             "completionEvents": [
               "onCommand:zovoTomcatServlet.openSample"

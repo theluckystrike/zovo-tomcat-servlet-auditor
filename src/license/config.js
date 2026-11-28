@@ -19,7 +19,7 @@ module.exports = {
       {
         "id": "diffTomcatServlet",
         "title": "Compare two servlet configs",
-        "line": "Compare two Tomcat or Jetty servlet container configs in Markdown across connectors, realms, cookies and findings."
+        "line": "Compare two Tomcat or Jetty servlet container configs in Markdown across connectors, auth stores, cookies and findings."
       },
       {
         "id": "exportTomcatInventory",
