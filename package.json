@@ -1,0 +1,289 @@
+{
+  "name": "zovo-tomcat-servlet-auditor",
+  "displayName": "Tomcat & Servlet Auditor",
+  "description": "Inspect server.xml, web.xml, context.xml, tomcat-users.xml, catalina.properties and jetty.xml offline in VS Code: Ghostcat AJP, weak TLS, plaintext JNDI passwords, manager roles and insecure cookies.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-tomcat-servlet-auditor"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-tomcat-servlet-auditor/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-tomcat-servlet-auditor#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "java",
+    "tomcat",
+    "jetty",
+    "servlet",
+    "jakarta",
+    "server.xml",
+    "web.xml",
+    "security",
+    "audit",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-tomcatservlet.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-tomcatservlet.viewer",
+        "displayName": "Tomcat & Servlet Auditor",
+        "selector": [
+          { "filenamePattern": "server.xml" },
+          { "filenamePattern": "web.xml" },
+          { "filenamePattern": "context.xml" },
+          { "filenamePattern": "tomcat-users.xml" },
+          { "filenamePattern": "catalina.properties" },
+          { "filenamePattern": "jetty.xml" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoTomcatServlet.openWith",
+        "title": "Open in Tomcat & Servlet Auditor",
+        "category": "Tomcat & Servlet Auditor",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "zovoTomcatServlet.openSample",
+        "title": "Open the Sample Tomcat server.xml",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.openWalkthrough",
+        "title": "Get Started",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.auditTomcatServlet",
+        "title": "Audit Tomcat & servlet config (Pro, 1 free try)",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.diffTomcatServlet",
+        "title": "Compare two servlet configs (Pro, 1 free try)",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.exportTomcatInventory",
+        "title": "Export servlet config report (Pro, 1 free try)",
+        "category": "Tomcat & Servlet Auditor"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoPro.auditTomcatServlet",
+        "title": "Zovo Pro: Audit Tomcat & servlet config"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoPro.diffTomcatServlet",
+        "title": "Zovo Pro: Compare two servlet configs"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoPro.exportTomcatInventory",
+        "title": "Zovo Pro: Export servlet config report"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoTitle.auditTomcatServlet",
+        "title": "Zovo Pro: Audit Tomcat & servlet config"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoTitle.diffTomcatServlet",
+        "title": "Zovo Pro: Compare two servlet configs"
+      },
+      {
+        "command": "zovoTomcatServlet.zovoTitle.exportTomcatInventory",
+        "title": "Zovo Pro: Export servlet config report"
+      },
+      {
+        "command": "zovoTomcatServlet.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoTomcatServlet.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoTomcatServlet.zovoTitle.auditTomcatServlet",
+          "when": "activeCustomEditorId == 'zovo-tomcatservlet.viewer' && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoTomcatServlet.zovoTitle.diffTomcatServlet",
+          "when": "activeCustomEditorId == 'zovo-tomcatservlet.viewer' && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoTomcatServlet.zovoTitle.exportTomcatInventory",
+          "when": "activeCustomEditorId == 'zovo-tomcatservlet.viewer' && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoTomcatServlet.openWith",
+          "when": "resourceFilename =~ /^(server\\.xml|web\\.xml|context\\.xml|tomcat-users\\.xml|catalina\\.properties|jetty\\.xml)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoTomcatServlet.zovoPro.auditTomcatServlet",
+          "when": "resourceFilename =~ /^(server\\.xml|web\\.xml|context\\.xml|tomcat-users\\.xml|catalina\\.properties|jetty\\.xml)$/i && !explorerResourceIsFolder && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoTomcatServlet.zovoPro.diffTomcatServlet",
+          "when": "resourceFilename =~ /^(server\\.xml|web\\.xml|context\\.xml|tomcat-users\\.xml|catalina\\.properties|jetty\\.xml)$/i && !explorerResourceIsFolder && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoTomcatServlet.zovoPro.exportTomcatInventory",
+          "when": "resourceFilename =~ /^(server\\.xml|web\\.xml|context\\.xml|tomcat-users\\.xml|catalina\\.properties|jetty\\.xml)$/i && !explorerResourceIsFolder && config.zovoTomcatServlet.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoTomcatServlet.auditTomcatServlet", "when": "config.zovoTomcatServlet.showProTools" },
+        { "command": "zovoTomcatServlet.diffTomcatServlet", "when": "config.zovoTomcatServlet.showProTools" },
+        { "command": "zovoTomcatServlet.exportTomcatInventory", "when": "config.zovoTomcatServlet.showProTools" },
+        { "command": "zovoTomcatServlet.zovoPro.auditTomcatServlet", "when": "false" },
+        { "command": "zovoTomcatServlet.zovoPro.diffTomcatServlet", "when": "false" },
+        { "command": "zovoTomcatServlet.zovoPro.exportTomcatInventory", "when": "false" },
+        { "command": "zovoTomcatServlet.zovoTitle.auditTomcatServlet", "when": "false" },
+        { "command": "zovoTomcatServlet.zovoTitle.diffTomcatServlet", "when": "false" },
+        { "command": "zovoTomcatServlet.zovoTitle.exportTomcatInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "Tomcat & Servlet Auditor",
+      "properties": {
+        "zovoTomcatServlet.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Tomcat, Jetty and Jakarta EE servlet config files up to this size open in Tomcat & Servlet Auditor."
+        },
+        "zovoTomcatServlet.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed connectors, realms, JNDI resources, servlet rules and findings shown on one page."
+        },
+        "zovoTomcatServlet.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (config audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoTomcatServlet.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Tomcat or servlet config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoTomcatServlet.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.tomcatservlet.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoTomcatServlet.start",
+        "title": "Get started with Tomcat & Servlet Auditor",
+        "description": "Inspect server.xml, web.xml, context.xml, tomcat-users.xml, catalina.properties and jetty.xml offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Tomcat or servlet config",
+            "description": "Click any server.xml, web.xml, context.xml, tomcat-users.xml, catalina.properties or jetty.xml file in the Explorer, or run Open in Tomcat & Servlet Auditor.\n[Open the sample Tomcat server.xml](command:zovoTomcatServlet.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A server.xml file open in the viewer showing connectors, realms, valves and security findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoTomcatServlet.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
